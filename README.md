@@ -9,7 +9,7 @@ Reproduction of Zhu et al., *Enhancing CNN-based channel estimation using transf
 | `EE58009_Extension_Munich.ipynb` | extension (dataset generation, E1-E4, hypothesis tests; optional cell 12b) |
 | `make_figures.py` | regenerates Figs. 1, 2 and 4-9 of the report from the two result files (output names: fig0_pipeline = Fig. 1, fig1_repro = 2, fig3_e1 = 4, fig4_e2snr = 5, fig5_e2eff = 6, fig6_e3 = 7, fig7_e4 = 8, fig8_e4snr = 9) |
 | `repro_fig5a_results.npz` | reproduction results (written by reproduction cell 15) |
-| `results.npz`, `hp.json`, `meta.json` | extension results, selected hyper-parameters, dataset settings (written to `ee58009_ckpt/munich/` on Drive) |
+| `results.npz` | extension results, selected hyper-parameters, dataset settings (written to `ee58009_ckpt/munich/` on Drive) |
 
 ## How to run (Google Colab, T4 GPU)
 1. **Reproduction.** Upload `EE58009_Fig5a_Reproduction.ipynb`, select a T4 GPU, run all cells in order (`QUICK = False`, `N_SEEDS = 5`). Cell 13 saves each finished seed to Drive (`ee58009_ckpt`); after a disconnect rerun cells 1-10, run `ctu_models = {}`, then cell 13. About 15-30 min.
